@@ -3,7 +3,7 @@
 [![Verify research package](https://github.com/t8pium/fvg-predictive-strength/actions/workflows/verify-package.yml/badge.svg)](https://github.com/t8pium/fvg-predictive-strength/actions/workflows/verify-package.yml)
 [![Static research report](https://img.shields.io/badge/report-GitHub%20Pages-58a6ff)](https://t8pium.github.io/fvg-predictive-strength/)
 
-**Two research tracks:** frozen CME MNQ evidence (2020–2026) + a reproducible public Nasdaq-100 proxy replication (2010–2026, 5M+ one-minute bars).
+**Two research tracks:** frozen CME MNQ evidence (2020–2026) + a replication pipeline for the NSX/USD proxy (2010–2026). The complete 12-stage run on 5,046,180 rows remains unfinished. The [evidence status](docs/PUBLIC_NASDAQ_RESEARCH.md) separates software validation from empirical results.
 
 > **Research question:** after controlling for distance, volatility, trend, session and ordinary price revisits, does the **FVG label itself** add useful predictive information?
 
